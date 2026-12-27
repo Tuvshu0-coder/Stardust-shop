@@ -1,6 +1,6 @@
 // Builds the static demo for GitHub Pages into _site/: node pages/build.js
 import { cpSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
-const BASE = '/rule3d-shop', read = f => readFileSync(new URL('../' + f, import.meta.url), 'utf8'), out = new URL('../_site/', import.meta.url);
+const BASE = '/Stardust-shop', read = f => readFileSync(new URL('../' + f, import.meta.url), 'utf8'), out = new URL('../_site/', import.meta.url);
 const pick = re => { const m = read('server.js').match(re); if (!m) throw new Error('server.js changed: ' + re); return m[1]; };
 rmSync(out, { recursive: true, force: true }); cpSync(new URL('../public/', import.meta.url), out, { recursive: true });
 const html = read('public/index.html').replace(/(href|src|action)="\//g, `$1="${BASE}/`)

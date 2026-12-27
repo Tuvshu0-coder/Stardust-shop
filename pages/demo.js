@@ -1,5 +1,5 @@
 // GitHub Pages cannot run server.js, so this answers the same API calls from the visitor's own browser. Nothing is sent anywhere.
-window.BASE = '/rule3d-shop';
+window.BASE = '/Stardust-shop';
 window.demoApi = async (url, opt) => {
   const get = (k, d) => { try { return JSON.parse(localStorage.getItem('r3d-demo-' + k)) ?? d; } catch { return d; } };
   const set = (k, v) => localStorage.setItem('r3d-demo-' + k, JSON.stringify(v));
